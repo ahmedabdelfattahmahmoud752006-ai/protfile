@@ -1,0 +1,692 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    position: relative;
+}
+
+body{
+    background-image: linear-gradient(to right ,black, rgb(56, 55, 55));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    width: 100 vw;
+    height: 100vh;
+}
+/* nav bar */
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;   
+    padding: 20px 60px;
+    width: 100%;
+    margin: 5px 30px;
+    border-radius: 10px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+
+
+}
+
+h1{
+    color: rgba(255, 255, 255, 0.699);
+}
+
+span{
+    color:rgb(145, 255, 0);
+}
+
+.nav-links ul{
+    display: flex;
+    gap: 40px;
+    
+}
+.nav-links{
+   display: flex;
+   align-items: center;
+  
+}
+a{
+    color: rgba(255, 255, 255, 0.699);
+}
+
+a:hover{
+    color:rgb(145, 255, 0);
+    cursor: pointer;
+    transition: all;
+    transition-duration: 0.5s;
+}
+.butns{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    width: 500px;
+    height: 100px;
+}
+.btn1 button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color:rgb(145, 255, 0);
+    color: rgb(8, 0, 0);
+    font-size: large;
+}
+.btn1 button:hover{
+    color:rgb(145, 255, 0);
+    background-color: black;
+    border: 1px  rgb(145, 255, 0) solid;
+    padding: 7px 10px;
+}
+.btn2 button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color:rgba(126, 126, 126, 0.336);
+    color: rgb(145, 255, 0);
+    border: 1px rgb(145, 255, 0) solid;
+    font-size: large;
+}
+.btn2 button:hover{
+    color:rgb(145, 255, 0);
+    background-color: black;
+    border: 1px  rgb(145, 255, 0) solid;
+    padding: 7px 10px;
+
+}
+
+   
+.icons {
+    display: flex;
+    gap: 40px;
+   font-size: 3rem;
+}
+
+i{
+    color:rgb(145, 255, 0);
+
+}
+.section-1{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    height: 600px;
+    margin-top: 70px;
+    
+}
+
+.data{
+    color: rgba(205, 226, 245, 0.767);
+
+    
+}
+
+.My-photo img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 2px 5px 20px rgb(145, 255, 0);
+    
+
+}
+
+h2{
+    font-size: 2rem;
+    color:rgb(145, 255, 0);
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    
+}
+h2::before{
+     content: "|";
+     animation-name: type;
+     animation-duration: 3s;
+     animation-iteration-count: infinite;
+     animation-fill-mode:forwards;
+    
+ }
+@keyframes type{
+    0%{
+        content: "A|";
+
+    }
+     5%{
+        content: "Ahm|";
+
+    }
+    10%{
+        content:"Ahme|" ;
+    }
+
+    15%{
+        content: "Ahmed";
+    }
+    20%{
+        content: "Ahmed A";
+    }
+    25%{
+        content: "Ahmed Abd";
+    }
+    50%{
+        content: "Ahmed Abdel ";
+    }
+    75%{
+        content: "Ahmed Abdelfa";
+    }
+    80%{
+        content:"Ahmed Abdelfatt" ;
+    }
+    90%{
+        content: "Ahmed Abdelfattah";
+    }
+        
+
+ }
+
+ 
+
+.p1{
+     color: rgb(146, 124, 53);
+     margin-bottom: 10px;
+}
+
+.p2{
+    color: antiquewhite;
+}
+.space{
+    width: 100%;
+    height: 1px;
+    background-color: rgb(145, 255, 0);
+    margin-top: 200px;
+}
+.section-2{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    align-items: center;
+    margin: 110px 100px;    
+    
+}
+.img2 img{
+    width: 400px;
+    border: 1px rgb(145, 255, 0) solid;
+}
+.about{
+    width: 600px;
+}
+.h3{
+    color: rgb(145, 255, 0);
+    font-size: xx-large;
+}
+.hh3{
+    color: white;
+    font-size: larger;
+}
+.p3{
+    color: rgba(240, 248, 255, 0.562);
+}
+.about-text{
+    color: white;
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+
+.ss{
+    display: flex;
+}
+.dd{
+    display: flex;
+    margin-top: 20px;
+}
+.ff{
+    display: flex;
+}
+.vv{
+    display: flex;
+    margin-top: 20px;
+}
+
+.btn3 button{
+    padding: 5px 10px;
+    border-radius: 10px 20px;
+    background-color:rgb(145, 255, 0);
+    color: rgb(8, 0, 0);
+    font-size: large;
+    margin-top: 30px;
+}
+
+.adress{
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+}
+.skils1{
+    width: 130px;
+    padding: 20px;
+    margin: 20px;
+    background-color:rgba(138, 137, 137, 0.377);
+    border-radius: 10px;
+}
+.skilss{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    color: white;
+    animation-name: tybe;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-direction:alternate;
+}
+
+.skilss:hover{
+    animation-play-state: paused;
+    
+}
+
+@keyframes tybe{
+    0%{
+        transform: translate(500px,0px);
+    }
+    100%{
+       transform: translate(-500px,0px);
+    }
+}
+    
+
+.II{
+    font-size: 6REM;
+    display: flex;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+.rr{
+    border-bottom: 3px solid rgb(145, 255, 0);
+}
+
+h3{
+    text-align: center;
+}
+
+
+.section-3{
+    color: #faebd7;
+}
+
+.h3-discribe{
+    display: flex;
+    color:rgb(146, 124, 53) ;
+    font-size: 2rem;
+
+}
+.oo{
+    border-bottom: 3px solid rgb(145, 255, 0);
+}
+
+.p-discribe{
+    color: #faebd7;
+    font-size: x-large;
+    margin-bottom: 50px;
+    
+}
+.discribe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 50px;
+}
+.pic img{
+    width: 100%;
+    height: 220px;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: white;
+   
+}
+.card1{
+    background-color: rgba(110, 110, 110, 0.637);
+    border-radius: 10px;
+    width: 25%;
+    
+}
+.card1:hover{
+    padding: 15px;
+}
+.discribe-card{
+    padding-left: 15px;
+}
+.p8{
+    border-left: 4px solid rgb(145, 255, 0);
+    padding-left:5px ;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+button{
+    margin: 10px 0px;
+    padding: 11px 15px;
+    border-radius: 10px;
+    border: 2px solid rgb(145, 255, 0);
+    background-color: transparent;
+    color: #faebd7;
+    display: flex;
+    gap: 5px;
+    font-size: large;
+}
+.icon1 i{
+    color: #faebd7;
+
+}
+
+button:hover{
+     border: 2px solid white;
+     background-color: #faebd75b;
+}
+
+
+
+
+.section-5{
+     display: flex;
+    justify-content: space-between;
+
+}
+iframe{
+    width: 600px;
+    height: 400px;
+    margin-right: 100px;
+    margin-bottom: 70px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    gap: 15px;
+   
+    margin-left: 50px;
+ }
+.inp{
+    box-shadow: 2px 2px 10px white;
+    padding: 10px;
+    background-color: #ffffff;
+ }
+.span5{
+     color:rgb(146, 124, 53) ;
+    border-bottom: 3px solid rgb(145, 255, 0);
+}
+  .inp1{
+    box-shadow: 2px 2px 10px white;
+    padding: 40px 10px;
+     background-color: #fafafa;
+    
+ }
+
+ .str{
+    margin: 20px;
+
+ }
+ .space5{
+     border: 2px solid rgb(145, 255, 0);
+     margin-bottom: 100px;
+     margin-top: 100px;
+
+    
+ }
+
+ .btn3 button{
+    padding:  10px 20px;
+    margin-top: 10px;
+    background-color:rgb(145, 255, 0);
+    border: 1px solid rgb(145, 255, 0);
+    color: rgb(255, 255, 255);
+    margin-bottom: 50px;
+    
+ }
+ .btn3 :hover{
+    color: rgb(145, 255, 0);
+    background-color: transparent;
+ }
+ footer{
+    background-color:rgb(3, 3, 22);
+    text-align: center;
+    padding: 25px;
+    color: white;
+   
+ }
+ .icon2 i{
+    color: #ffffff;
+    display: flex;
+    gap: 40px;
+   font-size: 3rem;
+}
+
+.p66{
+    display: flex;
+    justify-content: end;
+}
+
+
+
+ @media (max-width: 768px){
+
+    .skilss{
+        flex-direction: column;
+        align-items: center;
+        animation: none;
+    }
+
+    .card1{
+        width: 90%;
+    }
+
+    .section-5{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    iframe{
+        width: 90%;
+        height: 250px;
+        margin: 20px 0;
+    }
+
+    .inputs{
+        width: 90%;
+        margin-left: 0;
+    }
+
+    .II{
+        font-size: 2.5rem;
+        justify-content: center;
+    }
+
+    .h3-discribe{
+        font-size: 1.5rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .p-discribe{
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .cards{
+        flex-direction: column;
+        align-items: center;
+    }
+ }
+    
+
+
+ @media (min-width: 769px) and (max-width: 1024px){
+
+    .card1{
+        width: 45%;
+    }
+
+    iframe{
+        width: 100%;
+        height: 300px;
+        margin-right: 0;
+    }
+
+    .section-5{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .inputs{
+        width: 80%;
+        margin-left: 0;
+    }
+
+}
+
+
+
+
+
+ @media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .adress{
+        margin-top: 20px;
+        font-size: 1rem;
+    }
+
+    .II{
+        font-size: 2.5rem;
+        justify-content: center;
+    }
+
+
+    .skilss{
+        flex-direction: column;
+        align-items: center;
+        animation: none; 
+    }
+
+    .skils1{
+        width: 80%;
+        text-align: center;
+    }
+
+}
+ @media (min-width: 769px) and (max-width: 1024px){
+
+    
+    header{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+
+    .II{
+        font-size: 4rem;
+        justify-content: center;
+    }
+
+    
+    .skilss{
+        flex-wrap: wrap;
+        justify-content: center;
+        animation: none;
+    }
+
+    .skils1{
+        width: 40%;
+    }
+
+}
+
+
+
+
+
+
+@media (max-width: 768px){
+    .section-1{
+        margin-top: 20px;
+        padding: 0 10px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+
+    }
+
+    .section-2{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-1 .adress{
+        font-size: 1rem;
+    }
+
+    .section-1 .II{
+        font-size: 2.5rem;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px){
+    .section-1 .II{
+        font-size: 4rem;
+    }
+}
+
+
+@media (max-width: 768px){
+    .section-1{
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+
+    .section-1 .adress{
+        font-size: 1rem;
+    }
+
+    .section-1 .II{
+        font-size: 2.5rem;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px){
+    .section-1 .II{
+        font-size: 4rem;
+    }
+}
