@@ -20,18 +20,17 @@ body{
 /* nav bar */
 header{
     display: flex;
-    justify-content: space-around;
-    background-color: black;   
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.363);   
     padding: 20px 60px;
-    width: 100%;
+   width: 95.5%;
     margin: 5px 30px;
     border-radius: 10px;
     position: fixed;
     z-index: 1;
     top: 0;
-    left: 0;
-    right: 0;
-    
+
+    box-shadow: 1px 3px 15px rgb(145, 255, 0);
 
 
 }
@@ -70,6 +69,10 @@ a:hover{
     margin-top: 40px;
     width: 500px;
     height: 100px;
+}
+button{
+    padding: 5px 10px;
+    border-radius: 10px;
 }
 .btn1 button{
     padding: 10px 20px;
@@ -255,14 +258,7 @@ h2::before{
     margin-top: 20px;
 }
 
-.btn3 button{
-    padding: 5px 10px;
-    border-radius: 10px 20px;
-    background-color:rgb(145, 255, 0);
-    color: rgb(8, 0, 0);
-    font-size: large;
-    margin-top: 30px;
-}
+
 
 .adress{
     text-align: center;
@@ -368,7 +364,7 @@ h3{
     
 }
 .card1:hover{
-    padding: 15px;
+    box-shadow:  2px 3px 10px  rgb(145, 255, 0);
 }
 .discribe-card{
     padding-left: 15px;
@@ -381,8 +377,6 @@ h3{
 }
 button{
     margin: 10px 0px;
-    padding: 11px 15px;
-    border-radius: 10px;
     border: 2px solid rgb(145, 255, 0);
     background-color: transparent;
     color: #faebd7;
@@ -395,17 +389,14 @@ button{
 
 }
 
-button:hover{
-     border: 2px solid white;
-     background-color: #faebd75b;
-}
+
 
 
 
 
 .section-5{
      display: flex;
-    justify-content: space-between;
+    justify-content: center;
 
 }
 iframe{
@@ -449,9 +440,10 @@ iframe{
 
     
  }
-
+ 
  .btn3 button{
-    padding:  10px 20px;
+    border-radius: 10px;
+    padding:  5px 10px;
     margin-top: 10px;
     background-color:rgb(145, 255, 0);
     border: 1px solid rgb(145, 255, 0);
@@ -459,10 +451,27 @@ iframe{
     margin-bottom: 50px;
     
  }
+ 
+ .btn4 button{
+    border-radius: 10px;
+    padding:  5px 10px;
+    margin-top: 10px;
+    background-color:rgb(145, 255, 0);
+    border: 1px solid rgb(145, 255, 0);
+    color: rgb(255, 255, 255);
+    margin-bottom: 50px;
+    
+ }
+ .btn4 :hover{
+    color: rgb(145, 255, 0);
+    background-color: transparent;
+    box-shadow: 2px 3px 5px rgb(145, 255, 0);
+ }
  .btn3 :hover{
     color: rgb(145, 255, 0);
     background-color: transparent;
  }
+
  footer{
     background-color:rgb(3, 3, 22);
     text-align: center;
@@ -536,157 +545,371 @@ iframe{
     
 
 
- @media (min-width: 769px) and (max-width: 1024px){
+ 
 
-    .card1{
-        width: 45%;
-    }
+@media (max-width: 1024px) {
+  /* تعديل قسم المشاريع ليعرض كارتين في الصف بدلاً من 3 أو 4 */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+  }
+   header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+    width: 90%;
+  }
+  .btn4{
+    width: 135px;
+  }
 
-    iframe{
-        width: 100%;
-        height: 300px;
-        margin-right: 0;
-    }
+  /* تقليل الهوامش في الأقسام الرئيسية */
+  .section-1, main#abouut, .section-4 {
+    padding: 30px 20px;
+  }
 
-    .section-5{
-        flex-direction: column;
-        align-items: center;
-    }
+  /* تصغير خريطة جوجل لتناسب الشاشة */
+  section-4 iframe {
+    width: 100%;
+  }
+   header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .nav-links ul {
+   
+    display: none;
+  }
+  .data{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 10px;
+  }
+ 
+  .sool{
+    display: flex;
+    gap: 10px;
+  }
+  .sool a i{
+    font-size: 2rem;
+  }
 
-    .inputs{
-        width: 80%;
-        margin-left: 0;
-    }
+  
+  .section-1 {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center; 
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+    margin-left: 50px;
+  }
+  .butns{
+    text-align: center;
+    margin-left: 100px;
+  }
+.section-2{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center; 
+    text-align: center;
+    align-items: center;
+    gap: 30px;
 
 }
 
 
+  .My-photo img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+  }
 
+  /* --- (About Me) --- */
+  main#abouut {
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+  }
 
+  .My-photo1 img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+  }
 
- @media (max-width: 768px){
+  
+  .me-card {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+  }
 
-    header{
-        flex-direction: column;
-        text-align: center;
-        gap: 15px;
-    }
-
-    nav{
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .adress{
-        margin-top: 20px;
-        font-size: 1rem;
-    }
-
-    .II{
-        font-size: 2.5rem;
-        justify-content: center;
-    }
-
-
-    .skilss{
-        flex-direction: column;
-        align-items: center;
-        animation: none; 
-    }
-
-    .skils1{
-        width: 80%;
-        text-align: center;
-    }
-
-}
- @media (min-width: 769px) and (max-width: 1024px){
+  .bord{
+    box-shadow: 0 0 5px brown;
+  }
+         /*------skils --- */
+  .skils {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    animation: none;
+    align-items: center;
 
     
-    header{
-        flex-direction: column;
-        gap: 20px;
-    }
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
 
-    nav{
-        justify-content: center;
-        flex-wrap: wrap;
+  .card1 {
+    width: 100%;
+  }
+
+  /* --- قسم التواصل (Contact Us) --- */
+  .section-4 {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+  }
+  .section-4 .icon2{
+    
+  }
+
+  .inputs {
+    width: 100%;
+  }
+
+  .inputs input, .inputs button {
+    width: 100%; /* جعل حقول الإدخال والزر تملأ الشاشة */
+    box-sizing: border-box;
+  }
+
+  iframe {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    left: 70px; /* تقليل طول الخريطة */
+  }
+
+  /* --- الفوتر --- */
+  footer {
+    text-align: center;
+    padding: 10px;
+  }
+}
+@media (max-width: 550px){
+    .p3{
+        text-align: center;
+        width: 375px;
+        margin-left: 130px;
     }
+    .about-text{
+         text-align: center;
+        width: 400px;
+        margin-left: 140px;
+
+    }
+    .btn3{
+        text-align: center;
+        width: 400px;
+        margin-left: 140px;
 
 
-    .II{
-        font-size: 4rem;
-        justify-content: center;
     }
+    
+}
+
+
+
+/* =========================================
+   شاشات الهواتف المحمولة (أقل من 768 بكسل)
+========================================= */
+@media (max-width: 768px) {
+  /* --- الهيدر والقائمة --- */
+  header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+    width: 90%;
+  }
+  
+  .nav-links ul {
+   
+    display: none;
+  }
+  .data{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 10px;
+  }
+ 
+  .sool{
+    display: flex;
+    gap: 10px;
+  }
+  .sool a i{
+    font-size: 2rem;
+  }
+
+  
+  .section-1 {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center; 
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+    margin-left: 50px;
+  }
+  .butns{
+    text-align: center;
+    margin-left: 100px;
+  }
+.section-2{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center; 
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+
+  .My-photo img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  /* --- (About Me) --- */
+  main#abouut {
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .My-photo1 img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+  }
+
+  
+  .me-card {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .bord{
+    box-shadow: 0 0 5px brown;
+  }
+         /*------skils --- */
+  .skils {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    animation: none;
+    align-items: center;
 
     
-    .skilss{
-        flex-wrap: wrap;
-        justify-content: center;
-        animation: none;
-    }
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
 
-    .skils1{
-        width: 40%;
-    }
+  .card1 {
+    width: 100%;
+  }
 
+  /* --- قسم التواصل (Contact Us) --- */
+  .section-4 {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+  }
+  .section-4 .icon2{
+    
+  }
+
+  .inputs {
+    width: 100%;
+  }
+
+  .inputs input, .inputs button {
+    width: 100%; /* جعل حقول الإدخال والزر تملأ الشاشة */
+    box-sizing: border-box;
+  }
+
+  iframe {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    left: 70px; /* تقليل طول الخريطة */
+  }
+
+  /* --- الفوتر --- */
+  footer {
+    text-align: center;
+    padding: 10px;
+  }
 }
-
-
-
-
-
-
-@media (max-width: 768px){
-    .section-1{
-        margin-top: 20px;
-        padding: 0 10px;
-        display: flex;
-        flex-direction: column;
+@media (max-width: 550px){
+    .p3{
         text-align: center;
+        width: 375px;
+        margin-left: 130px;
+    }
+     header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+    width: 85%;
+  }
+    .about-text{
+         text-align: center;
+        width: 400px;
+        margin-left: 140px;
 
     }
-
-    .section-2{
-        flex-direction: column;
+    .btn3{
         text-align: center;
+        width: 400px;
+        margin-left: 140px;
+
+
     }
-
-    .section-1 .adress{
-        font-size: 1rem;
-    }
-
-    .section-1 .II{
-        font-size: 2.5rem;
-    }
-}
-
-
-@media (min-width: 769px) and (max-width: 1024px){
-    .section-1 .II{
-        font-size: 4rem;
-    }
-}
-
-
-@media (max-width: 768px){
-    .section-1{
-        margin-top: 20px;
-        padding: 0 10px;
-    }
-
-    .section-1 .adress{
-        font-size: 1rem;
-    }
-
-    .section-1 .II{
-        font-size: 2.5rem;
-    }
-}
-
-
-@media (min-width: 769px) and (max-width: 1024px){
-    .section-1 .II{
-        font-size: 4rem;
-    }
+    
 }
